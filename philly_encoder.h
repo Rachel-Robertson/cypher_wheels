@@ -149,7 +149,7 @@ struct Philly_Encoder{
         accepts:        one integer
         returns:        void
         description:    Prints the value of each wheel at a given index,
-                        this variation is only used on start up to improove
+                        this variation is only used on start up to improve
         formatting for printing the initial wheel values
     */
     void printLine(int index){
@@ -159,10 +159,11 @@ struct Philly_Encoder{
     }
 
     /*
-        Function Name:  printLine()
+        Function Name:  printResultLine()
         accepts:        one integer
         returns:        void
-        description:    Prints the value of each wheel at a given index
+        description:    Prints the value of each wheel at a given index,
+                        designed specially for the ending of the program
     */
     void printResultLine(int index){
         cout << sW1.at(index) << sW2.at(index) << sW3.at(index) << sW4.at(index) 
