@@ -15,3 +15,16 @@ Potential development for this program:
 4. Create a main driver to house a menu for accessing many kinds of encoders / decoders
 5. Optimize wheel shifting with templates
 6. Make a more appealing UI
+
+# Example
+1. Type the desired message
+<img width="746" height="772" alt="Screenshot 2026-12-05 225924" src="https://github.com/user-attachments/assets/7cc6c77e-f1ff-4a48-b4c9-7e75027fffd6" />
+
+2. View all possible encodings of that message
+<img width="567" height="745" alt="Screenshot 2026-12-05 225937" src="https://github.com/user-attachments/assets/1fba6235-84cc-4c7a-aada-3504e926bb88" />
+
+3. Reinput one of the possible encodings
+<img width="745" height="770" alt="Screenshot 2026-12-05 225958" src="https://github.com/user-attachments/assets/ed231958-33d3-4c49-845b-aa5d375d7bd6" />
+
+4. View all possible decoded versions and find the original message
+<img width="565" height="755" alt="Screenshot 2026-12-05 230011" src="https://github.com/user-attachments/assets/79b04589-71d0-489b-9b87-a8bea8d01afd" />
