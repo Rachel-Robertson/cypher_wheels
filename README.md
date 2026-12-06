@@ -29,3 +29,4 @@ The basic concept is to take 12 wheels with characters at different positions an
 4. Create a main driver to house a menu for accessing many kinds of encoders / decoders
 5. Optimize wheel shifting with templates
 6. Make a more appealing UI
+7. Turn into a locally hosted web app
