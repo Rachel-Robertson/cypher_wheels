@@ -6,6 +6,7 @@ During a trip to Philadelphia, a friend of mine got me a classic wheel cipher. I
 ** **
 The basic concept is to take 12 wheels with characters at different positions and encode a 12 character message with them. By taking the encoded version of the string and reinputting it into the program you get the original message back.
 \
+\
 Potential development for this program:
 1. Add additional wheel options
 2. Create a main driver to house a menu for accessing many kinds of encoders / decoders
