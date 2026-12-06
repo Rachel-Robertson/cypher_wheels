@@ -25,7 +25,7 @@ The basic concept is to take 12 wheels with characters at different positions an
 # Future Development Goals
 1. Make the wheel system able to handle a message of any size
 2. Add additional wheel options
-3. Make an option that lets users to read and write from text files
+3. Make an option that allows users to read and write from text files
 4. Create a main driver to house a menu for accessing many kinds of encoders / decoders
 5. Optimize wheel shifting with templates
 6. Make a more appealing UI
