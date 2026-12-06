@@ -22,7 +22,7 @@ The basic concept is to take 12 wheels with characters at different positions an
 4. View all possible decoded versions and find the original message
 <img width="565" height="755" alt="Screenshot 2026-12-05 230011" src="https://github.com/user-attachments/assets/79b04589-71d0-489b-9b87-a8bea8d01afd" />
 
-# Opportunities for Development
+# Future Development Goals
 1. Make the wheel system able to handle a message of any size
 2. Add additional wheel options
 3. Make an option that lets users to read and write from text files
