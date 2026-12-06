@@ -8,13 +8,6 @@ The basic concept is to take 12 wheels with characters at different positions an
 \
 \
 ![Logo](https://cdn.discordapp.com/attachments/1110390821699731476/1525270656965677106/IMG_2070.jpg?ex=6b15e47e&is=6b1492fe&hm=6788e49647f9c2d9e3c000668928885aa748a29c854cca23b5fe6068bdb92957)
-Potential development for this program:
-1. Add additional wheel options
-2. Make the wheel system able to handle a message of any size
-3. Make an option that lets users to read and write from text files
-4. Create a main driver to house a menu for accessing many kinds of encoders / decoders
-5. Optimize wheel shifting with templates
-6. Make a more appealing UI
 
 # Example
 1. Type the desired message
@@ -28,3 +21,11 @@ Potential development for this program:
 
 4. View all possible decoded versions and find the original message
 <img width="565" height="755" alt="Screenshot 2026-12-05 230011" src="https://github.com/user-attachments/assets/79b04589-71d0-489b-9b87-a8bea8d01afd" />
+
+# Opportunities for Development
+1. Make the wheel system able to handle a message of any size
+2. Add additional wheel options
+3. Make an option that lets users to read and write from text files
+4. Create a main driver to house a menu for accessing many kinds of encoders / decoders
+5. Optimize wheel shifting with templates
+6. Make a more appealing UI
