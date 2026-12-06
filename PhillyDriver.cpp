@@ -86,16 +86,18 @@ int main(){
 
         // Input validation
         while(!cin || ((message != "N") && (message != "Y"))){
-            
+            cin.clear();                                                // clears cin error state
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');        // clears buffer
             // Changes all characters to uppercase
+        
+            cout << "Please enter either 'Y' or 'N' " << endl;
+            cout << "Would you like to decode another string? (Y/N)" << endl;
+            cin >> message;
             for (int i=0; i < message.size(); i++){
                 if(isalpha(message.at(i))){
                     message.at(i) = toupper(message.at(i));
                 }
             }
-            cout << "Please enter either 'Y' or 'N' " << endl;
-            cout << "Would you like to decode another string? (Y/N)" << endl;
-            cin >> message;
             cout << endl;
         }
 

@@ -9,6 +9,7 @@
 **************************************************************/
 #include <iostream>
 #include <cctype>
+#include <limits>
 using namespace std;
 const int WHEEL_SIZE = 27;
 
