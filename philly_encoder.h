@@ -190,7 +190,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 1){
-            cout << "Unexpected Error: encoded message is < 1 character long" << endl;
+            cout << "Warning: encoded message is < 1 character long" << endl;
             return;
         }
 
@@ -207,7 +207,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 1" << endl;
+            cout << "Warning: No matching character for Wheel 1" << endl;
             return;
         }
 
@@ -251,7 +251,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 2){
-            cout << "Unexpected Error: encoded message is < 2 character long" << endl;
+            cout << "Warning: encoded message is < 2 character long" << endl;
             return;
         }
 
@@ -268,7 +268,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 2" << endl;
+            cout << "Warning: No matching character for Wheel 2" << endl;
             return;
         }
 
@@ -312,7 +312,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 3){
-            cout << "Unexpected Error: encoded message is < 3 character long" << endl;
+            cout << "Warning: encoded message is < 3 character long" << endl;
             return;
         }
 
@@ -328,7 +328,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 3" << endl;
+            cout << "Warning: No matching character for Wheel 3" << endl;
             return;
         }
 
@@ -372,7 +372,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 4){
-            cout << "Unexpected Error: encoded message is < 4 character long" << endl;
+            cout << "Warning: encoded message is < 4 character long" << endl;
             return;
         }
 
@@ -389,7 +389,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 4" << endl;
+            cout << "Warning: No matching character for Wheel 4" << endl;
             return;
         }
 
@@ -433,7 +433,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 5){
-            cout << "Unexpected Error: encoded message is < 5 character long" << endl;
+            cout << "Warning: encoded message is < 5 character long" << endl;
             return;
         }
 
@@ -450,7 +450,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 5" << endl;
+            cout << "Warning: No matching character for Wheel 5" << endl;
             return;
         }
 
@@ -494,7 +494,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 6){
-            cout << "Unexpected Error: encoded message is < 6 character long" << endl;
+            cout << "Warning: encoded message is < 6 character long" << endl;
             return;
         }
 
@@ -510,7 +510,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 6" << endl;
+            cout << "Warning: No matching character for Wheel 6" << endl;
             return;
         }
 
@@ -554,7 +554,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 7){
-            cout << "Unexpected Error: encoded message is < 7 character long" << endl;
+            cout << "Warning: encoded message is < 7 character long" << endl;
             return;
         }
 
@@ -570,7 +570,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 7" << endl;
+            cout << "Warning: No matching character for Wheel 7" << endl;
             return;
         }
 
@@ -614,7 +614,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 8){
-            cout << "Unexpected Error: encoded message is < 8 character long" << endl;
+            cout << "Warning: encoded message is < 8 character long" << endl;
             return;
         }
 
@@ -630,7 +630,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 8" << endl;
+            cout << "Warning: No matching character for Wheel 8" << endl;
             return;
         }
 
@@ -674,7 +674,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 9){
-            cout << "Unexpected Error: encoded message is < 9 character long" << endl;
+            cout << "Warning: encoded message is < 9 character long" << endl;
             return;
         }
 
@@ -690,7 +690,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 9" << endl;
+            cout << "Warning: No matching character for Wheel 9" << endl;
             return;
         }
 
@@ -734,7 +734,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 10){
-            cout << "Unexpected Error: encoded message is < 10 character long" << endl;
+            cout << "Warning: encoded message is < 10 character long" << endl;
             return;
         }
 
@@ -750,7 +750,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 10" << endl;
+            cout << "Warning: No matching character for Wheel 10" << endl;
             return;
         }
 
@@ -794,7 +794,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 11){
-            cout << "Unexpected Error: encoded message is < 11 character long" << endl;
+            cout << "Warning: encoded message is < 11 character long" << endl;
             return;
         }
 
@@ -810,7 +810,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 11" << endl;
+            cout << "Warning: No matching character for Wheel 11" << endl;
             return;
         }
 
@@ -854,7 +854,7 @@ struct Philly_Encoder{
 
         // Checks if the key is too short to shift the wheel
         if (key.size() < 12){
-            cout << "Unexpected Error: encoded message is < 12 character long" << endl;
+            cout << "Warning: encoded message is < 12 character long" << endl;
             return;
         }
 
@@ -870,7 +870,7 @@ struct Philly_Encoder{
             // Search was sucessful
         }
         else{
-            cout << "Unexpected error: No matching character for Wheel 12" << endl;
+            cout << "Warning: No matching character for Wheel 12" << endl;
             return;
         }
 
